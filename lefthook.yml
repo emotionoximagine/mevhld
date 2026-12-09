@@ -1,0 +1,13 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+pre-commit:
+  commands:
+    check:
+      glob: "*.{js,ts,cjs,mjs,d.cts,d.mts,jsx,tsx,json,jsonc}"
+      run: pnpm run lint
+      stage_fixed: true
+pre-push:
+  commands:
+    check:
+      glob: "*.{js,ts,cjs,mjs,d.cts,d.mts,jsx,tsx,json,jsonc}"
+      run: pnpm run build
+      stage_fixed: true

@@ -1,0 +1,407 @@
+[
+  {
+    "expansionId": "B4",
+    "name": "Dragon-type Pokémon",
+    "requiredCards": [
+      {
+        "options": [
+          "B4-116",
+          "B4b-169",
+          "B4-117",
+          "B4b-170",
+          "B4-118",
+          "B4-119",
+          "B4-120",
+          "B4b-173",
+          "B4-121",
+          "B4-122",
+          "B4-123",
+          "B4-124",
+          "B4b-177",
+          "B4-125",
+          "B4-126",
+          "B4-127",
+          "B4-128",
+          "B4-175",
+          "B4-176",
+          "B4-177",
+          "B4-188",
+          "B4-203",
+          "B4-233"
+        ],
+        "amount": 5
+      }
+    ],
+    "reward": "Wonder Hourglass ×12<br />Shop Ticket ×2",
+    "secret": false
+  },
+  {
+    "expansionId": "B4",
+    "name": "A Storm Is Coming",
+    "requiredCards": [
+      {
+        "options": ["B4-8", "B4-25", "B4b-37", "B4-30", "B4-51", "B4-52", "B4-53", "B4-56", "B4-59", "B4-66", "B4-98", "B4-100"],
+        "amount": 5
+      }
+    ],
+    "reward": "Wonder Hourglass ×12<br />Shop Ticket ×2",
+    "secret": false
+  },
+  {
+    "expansionId": "B4",
+    "name": "Pokémon That Live in the City",
+    "requiredCards": [
+      {
+        "options": [
+          "B4-22",
+          "B4-50",
+          "B4b-83",
+          "B4-67",
+          "B4-71",
+          "B4b-104",
+          "B4-111",
+          "B4-174",
+          "B4-115",
+          "B4-121",
+          "B4-128",
+          "B4-177",
+          "B4-132",
+          "B4-135",
+          "B4-173",
+          "B4-178"
+        ],
+        "amount": 5
+      }
+    ],
+    "reward": "Wonder Hourglass ×12<br />Shop Ticket ×2",
+    "secret": false
+  },
+  {
+    "expansionId": "B4",
+    "name": "Under Construction",
+    "requiredCards": [
+      {
+        "options": ["B4-87"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-88"],
+        "amount": 1
+      }
+    ],
+    "reward": "Wonder Hourglass ×12<br />Shop Ticket ×2",
+    "secret": false
+  },
+  {
+    "expansionId": "B4",
+    "name": "Pokémon That Emit Sonic Waves",
+    "requiredCards": [
+      {
+        "options": ["B4-75", "B4-76", "B4-121", "B4-122", "B4-176"],
+        "amount": 4
+      }
+    ],
+    "reward": "Wonder Hourglass ×12<br />Shop Ticket ×2",
+    "secret": false
+  },
+  {
+    "expansionId": "B4",
+    "name": "Collect 3 Absol cards",
+    "requiredCards": [
+      {
+        "options": ["B4-100"],
+        "amount": 3
+      }
+    ],
+    "reward": "Absol (profile icon)",
+    "secret": false
+  },
+  {
+    "expansionId": "B4",
+    "name": "Collect 3 Ralts cards",
+    "requiredCards": [
+      {
+        "options": ["B4-71", "B4b-104", "B4-167"],
+        "amount": 3
+      }
+    ],
+    "reward": "Ralts (profile icon)",
+    "secret": false
+  },
+  {
+    "expansionId": "B4",
+    "name": "Legends of the Hoenn Region",
+    "requiredCards": [
+      {
+        "options": ["B4-41", "B4-162"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-83"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-119", "B4-120", "B4b-173", "B4-188", "B4-203"],
+        "amount": 1
+      }
+    ],
+    "reward": "Wonder Hourglass ×12<br />Shop Ticket ×2",
+    "secret": true
+  },
+  {
+    "expansionId": "B4",
+    "name": "Pokémon at the Harbor",
+    "requiredCards": [
+      {
+        "options": ["B4-32"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-34"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-165"],
+        "amount": 1
+      }
+    ],
+    "reward": "Wonder Hourglass ×12<br />Shop Ticket ×2",
+    "secret": true
+  },
+  {
+    "expansionId": "B4",
+    "name": "Pokémon Spending Time in the Park",
+    "requiredCards": [
+      {
+        "options": ["B4-49"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-54"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-140"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-171"],
+        "amount": 1
+      }
+    ],
+    "reward": "Wonder Hourglass ×12<br />Shop Ticket ×2",
+    "secret": true
+  },
+  {
+    "expansionId": "B4",
+    "name": "Back-Alley Pokémon",
+    "requiredCards": [
+      {
+        "options": ["B4-27"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-93"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-96"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-129"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-130"],
+        "amount": 1
+      }
+    ],
+    "reward": "Wonder Hourglass ×12<br />Shop Ticket ×2",
+    "secret": true
+  },
+  {
+    "expansionId": "B4",
+    "name": "A Fusion of Mega Metagross",
+    "requiredCards": [
+      {
+        "options": ["B4-106", "B4b-158"],
+        "amount": 2
+      },
+      {
+        "options": ["B4-107", "B4b-159"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-108"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-109", "B4b-160", "B4-187", "B4-200"],
+        "amount": 1
+      }
+    ],
+    "reward": "Wonder Hourglass ×12<br />Shop Ticket ×2",
+    "secret": true
+  },
+  {
+    "expansionId": "B4",
+    "name": "Ruler of the Skies Museum 1",
+    "requiredCards": [
+      {
+        "options": ["B4-156"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-157"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-158"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-159"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-160"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-161"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-162"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-163"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-164"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-165"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-166"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-167"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-168"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-169"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-170"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-171"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-172"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-173"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-174"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-175"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-176"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-177"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-178"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-179"],
+        "amount": 1
+      }
+    ],
+    "reward": "Wonder Hourglass ×36<br />Pack Hourglass ×12<br />Shop Ticket ×10",
+    "secret": true
+  },
+  {
+    "expansionId": "B4",
+    "name": "Ruler of the Skies Museum 2",
+    "requiredCards": [
+      {
+        "options": ["B4-194"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-195"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-196"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-197"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-198"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-199"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-200"],
+        "amount": 1
+      },
+      {
+        "options": ["B4-201"],
+        "amount": 1
+      }
+    ],
+    "reward": "Wonder Hourglass ×36<br />Pack Hourglass ×12<br />Shop Ticket ×10",
+    "secret": true
+  },
+  {
+    "expansionId": "B4",
+    "name": "A Profusion of Mega Metagross?!",
+    "requiredCards": [
+      {
+        "options": ["B4-106", "B4b-158", "B4-107", "B4b-159", "B4-108"],
+        "amount": 29
+      },
+      {
+        "options": ["B4-109", "B4b-160", "B4-187", "B4-200"],
+        "amount": 1
+      }
+    ],
+    "reward": "Mega Metagross (emblem)",
+    "secret": true
+  }
+]

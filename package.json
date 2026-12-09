@@ -1,0 +1,35 @@
+{
+  "name": "tcg-pocket-collection-tracker",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "lint": "pnpm run biome:check",
+    "lint:fix": "pnpm run biome:fix",
+    "biome:check": "pnpm biome check --error-on-warnings --formatter-enabled=true --linter-enabled=true .",
+    "biome:fix": "pnpm biome check --write --error-on-warnings --formatter-enabled=true --linter-enabled=true .",
+    "prepare": "lefthook install",
+    "dev": "pnpm --filter frontend run dev",
+    "build": "pnpm --filter frontend run build",
+    "import-pokemon-zone": "tsx scripts/import-pokemon-zone.ts && tsx scripts/generate-scan-hashes.ts && tsx scripts/generate-image-locales.ts && tsx scripts/sql/generate-cards-table.ts && pnpm biome format --files-max-size=10000000 --write frontend/assets/cards.json frontend/assets/mission-only-cards.json frontend/assets/image-locales.json frontend/public/hashes",
+    "pz-set-info": "tsx scripts/pz-set-info.ts",
+    "verify-cards": "tsx scripts/verify-cards.ts",
+    "hashes": "tsx scripts/generate-scan-hashes.ts",
+    "schema:dump": "pg_dump --host=db.vcwloujmsjuacqpwthee.supabase.co --username=postgres --dbname=postgres --port=5432 --schema-only --no-owner --no-privileges --schema=public --file=scripts/sql/schema.sql",
+    "sync-locales": "node scripts/sync-locales.js"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.5.14",
+    "lefthook": "^2.1.12",
+    "tsx": "^4.23.13"
+  },
+  "type": "module",
+  "packageManager": "pnpm@12.4.1+sha512.2e81e399d73fe8390dab25e06aa788ab7a5908248d2f5a370f82b481147a6a7a367bf8048f9a6fdb6460f21a66f0542dedb8b94ca2c8723596741920b1656d4c",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "cheerio": "^1.1.2",
+    "glob": "^13.0.0",
+    "sharp": "0.35.4"
+  }
+}
